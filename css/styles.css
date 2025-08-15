@@ -1,0 +1,43 @@
+/* ARQUIVO: styles.css
+   OBJETIVO: Estilos globais e definição de variáveis do Design System.
+*/
+
+/* Variáveis CSS globais para fácil manutenção e temas futuros */
+:root {
+    /* Paleta de Cores - conforme especificação */
+    --primary-color: #2563EB;      /* Azul */
+    --secondary-color: #10B981;    /* Verde */
+    --text-color: #111827;         /* Texto escuro */
+    --light-background: #F3F4F6;   /* Fundo claro */
+    --border-color: #E5E7EB;       /* Bordas/Divisórias */
+    --white: #FFFFFF;              /* Branco puro para cards, etc. */
+
+    /* Tipografia - conforme especificação */
+    --font-headings: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+    
+    /* Variáveis de layout para consistência */
+    --container-width: 1120px;     /* Largura máxima do conteúdo central */
+    --border-radius: 8px;          /* Arredondamento de bordas padrão */
+    --transition-speed: 0.3s;      /* Velocidade padrão para animações */
+}
+
+/* Reset de CSS e Padrões Globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box; /* Faz o cálculo de padding e border não afetar o tamanho final do elemento */
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--light-background);
+    color: var(--text-color);
+    line-height: 1.6; /* Melhora a legibilidade */
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-headings);
+    color: var(--primary-color);
+    margin-bottom: 1rem;
+}
