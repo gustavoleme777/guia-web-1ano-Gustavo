@@ -15,6 +15,44 @@
     <script src="js/app.js" defer></script>
 </head>
 <body>
-    <h1>Página de Quiz em Construção</h1>
+    <header class="site-header">
+        <h1>Quiz de Desenvolvimento Web</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="tecnologias.html">Tecnologias</a>
+            <a href="boas-praticas.html">Boas Práticas</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="fluxo.html">Fluxo</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="intro">
+            <h2>Teste seus conhecimentos!</h2>
+            <form id="quiz-form">
+                <div class="card">
+                    <h3>1. Qual tag HTML é usada para criar um link?</h3>
+                    <label><input type="radio" name="q1" value="a"> &lt;a&gt;</label><br>
+                    <label><input type="radio" name="q1" value="link"> &lt;link&gt;</label><br>
+                    <label><input type="radio" name="q1" value="href"> &lt;href&gt;</label>
+                </div>
+                <div class="card">
+                    <h3>2. Qual propriedade CSS centraliza um elemento?</h3>
+                    <label><input type="radio" name="q2" value="margin"> margin</label><br>
+                    <label><input type="radio" name="q2" value="center"> center</label><br>
+                    <label><input type="radio" name="q2" value="align"> align</label>
+                </div>
+                <div class="card">
+                    <h3>3. Qual comando JavaScript exibe algo no console?</h3>
+                    <label><input type="radio" name="q3" value="console.log"> console.log</label><br>
+                    <label><input type="radio" name="q3" value="print"> print</label><br>
+                    <label><input type="radio" name="q3" value="echo"> echo</label>
+                </div>
+                <button type="submit" class="main-btn">Enviar respostas</button>
+            </form>
+            <div id="quiz-result" class="card-info" style="display:none;"></div>
+        </section>
+    </main>
+</body>
+</html>
 </body>
 </html>

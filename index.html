@@ -15,6 +15,41 @@
     <script src="js/app.js" defer></script>
 </head>
 <body>
-    <h1>Página Principal em Construção</h1>
+    <header class="site-header">
+        <h1>Guia Profissional de Desenvolvimento Web</h1>
+        <nav>
+            <a href="index.html">Início</a>
+            <a href="tecnologias.html">Tecnologias</a>
+            <a href="boas-praticas.html">Boas Práticas</a>
+            <a href="quiz.html">Quiz</a>
+            <a href="fluxo.html">Fluxo</a>
+        </nav>
+    </header>
+    <main class="container">
+        <section class="intro">
+            <h2>Bem-vindo!</h2>
+            <p>Este guia foi criado para ajudar estudantes do 1º ano a entenderem os fundamentos do desenvolvimento web moderno.</p>
+        </section>
+        <section class="cards">
+            <div class="card" data-card="HTML">
+                <h3>HTML</h3>
+                <p>Estruture suas páginas com semântica e acessibilidade.</p>
+                <button class="card-btn">Saiba mais</button>
+            </div>
+            <div class="card" data-card="CSS">
+                <h3>CSS</h3>
+                <p>Estilize e crie layouts responsivos e atraentes.</p>
+                <button class="card-btn">Saiba mais</button>
+            </div>
+            <div class="card" data-card="JavaScript">
+                <h3>JavaScript</h3>
+                <p>Adicione interatividade e dinamicidade ao seu site.</p>
+                <button class="card-btn">Saiba mais</button>
+            </div>
+        </section>
+        <button id="btn" class="main-btn">Clique para interagir</button>
+        <p id="mensagem"></p>
+        <div id="card-info" class="card-info" style="display:none;"></div>
+    </main>
 </body>
 </html>
